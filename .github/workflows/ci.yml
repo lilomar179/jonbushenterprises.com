@@ -34,7 +34,7 @@ jobs:
       - run: npm ci
       # Cache the browser download; key changes when the Playwright version in package-lock.json changes.
       - name: Cache Playwright browser
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/ms-playwright
           key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
